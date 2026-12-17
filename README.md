@@ -244,7 +244,7 @@ free-sgbd-cgsz/
 ### Install and run
 
 ```bash
-cd free-sgbd-cgsz
+cd BikeFleet-Management-System
 cp config/database.example.php config/database.php   # then fill in login / password
 php database/bin/migrate.php reset                    # creates the tables + sample data
 php -S localhost:8080 -t public                       # http://localhost:8080
