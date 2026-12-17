@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Design tokens — couleurs, rayons, ombres. Thème clair par défaut,
+   thème sombre via [data-theme="dark"] (posé par le script du <head>).
+   ========================================================================== */
+:root {
+    --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+    --bg: #f3f5f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --surface-3: #e9eef5;
+    --border: #e1e7ef;
+    --border-strong: #cbd5e1;
+    --text: #0f1b2d;
+    --muted: #5d6b82;
+
+    --primary: #2563eb;
+    --primary-ink: #1d4ed8;
+    --primary-soft: #e6eeff;
+    --ok: #16a34a;      --ok-soft: #e2f6e9;      --ok-ink: #15803d;
+    --info: #7c5cf0;    --info-soft: #eeeafd;    --info-ink: #5b3fd1;
+    --warn: #e08a0b;    --warn-soft: #fdf0d6;    --warn-ink: #a85d05;
+    --danger: #dc2626;  --danger-soft: #fde8e8;  --danger-ink: #b91c1c;
+    --neutral: #8794a8; --neutral-soft: #eaeef4; --neutral-ink: #556278;
+
+    --sidebar-bg: #0f1b2d;
+    --sidebar-text: #aab8cd;
+    --sidebar-active: rgba(96, 150, 255, .16);
+
+    --radius: 12px;
+    --radius-sm: 8px;
+    --shadow: 0 1px 2px rgba(15, 27, 45, .05), 0 6px 18px -8px rgba(15, 27, 45, .10);
+    --shadow-lg: 0 18px 40px -12px rgba(15, 27, 45, .28);
+    --focus: 0 0 0 3px rgba(37, 99, 235, .35);
+
+    color-scheme: light;
+}
+
+[data-theme="dark"] {
+    --bg: #0a111d;
+    --surface: #111b2c;
+    --surface-2: #0e1727;
+    --surface-3: #1b2940;
+    --border: #1f2d44;
+    --border-strong: #2d3f5b;
+    --text: #e8eef8;
+    --muted: #93a3bc;
+
+    --primary: #5b8def;
+    --primary-ink: #8fb0ff;
+    --primary-soft: rgba(91, 141, 239, .16);
+    --ok: #34d17a;      --ok-soft: rgba(52, 209, 122, .15);   --ok-ink: #5ee39a;
+    --info: #9b83ff;    --info-soft: rgba(155, 131, 255, .16); --info-ink: #b7a6ff;
+    --warn: #f5a524;    --warn-soft: rgba(245, 165, 36, .15);  --warn-ink: #ffc15c;
+    --danger: #f26b6b;  --danger-soft: rgba(242, 107, 107, .15); --danger-ink: #ff9a9a;
+    --neutral: #7d8ba1; --neutral-soft: rgba(125, 139, 161, .16); --neutral-ink: #a9b6ca;
+
+    --sidebar-bg: #070d17;
+    --sidebar-active: rgba(91, 141, 239, .18);
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 22px -10px rgba(0, 0, 0, .55);
+    --shadow-lg: 0 18px 40px -12px rgba(0, 0, 0, .7);
+    --focus: 0 0 0 3px rgba(91, 141, 239, .45);
+
+    color-scheme: dark;
+}
